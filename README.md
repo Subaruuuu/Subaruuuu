@@ -20,7 +20,7 @@
 <img align="left" height="200" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2hvcDZ2ZTRkNjk1dnRldGN1dXk1ZHJoZmVwYTY1MWFkOTVtNjljbSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/qgQUggAC3Pfv687qPC/giphy.gif" style="margin: 10px;"/>
 -->
 
-<img align="left" height="200" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzBodDhkNnlhdzByZ2xvYmNjNXlmaHZhZDN5M3BuMHMxc2x1MXU4ZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26tn33aiTi1jkl6H6/giphy.gif" style="margin: 10px;"/>
+<!-- <img align="left" height="200" src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzBodDhkNnlhdzByZ2xvYmNjNXlmaHZhZDN5M3BuMHMxc2x1MXU4ZSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/26tn33aiTi1jkl6H6/giphy.gif" style="margin: 10px;"/> -->
 
 <!--
 <img align="left" height="210" src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExaTR1bmt3ZzMyazhyNHAzN29tOWR6dTVvMmhud3l5cjEzZmRkYnk4NCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MdA16VIoXKKxNE8Stk/giphy.gif" style="margin: 10px;"/>
